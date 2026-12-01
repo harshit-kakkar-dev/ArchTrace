@@ -1,5 +1,5 @@
-Markdown
-# 🧭 ArchTrace
+
+# ArchTrace
 
 **Institutional Memory & Unwritten Decision Recovery for Open Source**
 
